@@ -1,0 +1,53 @@
+ # Create GitHub Account.
+->  Navigate to GitHub.com
+->  Create account provide
+    email, username, password and click on create button
+->  user will receive verification code on mail, provide that to further process.
+
+-> click on submit, account creation successful.
+
+##### Create Repository #####
+
+->  Click on create repository green button
+->  Provide Repository name e.g. PythonAutomation
+->  Provide Repo description.
+->  Select repository as Public/Private.
+->  Enabled readme option
+->  click on create repository button.
+->  Repository successfully created.
+
+########## Install git client on our local machine #################
+
+->  download git client from given path 
+     https://github.com/git-for-windows/git/releases/download/v2.51.2.windows.1/Git-2.51.2-64-bit.exe
+
+
+-> Install git client, follow next , next .. and completed the installation.
+
+->  Create a folder with name "AutomationProject" in C driver.
+
+->  Open AutomationProject folder then right click in the folder 
+    and open git terminal by selection option "Open git Base here"
+
+-> Git terminal open successfully.
+
+->  Run a command "git --help" it will show all available git commands.
+
+########## Clone Repository To the local system ###
+
+->  Go GitHub server and click on code button ->  copy the https git url from server.
+
+->  Open git terminal and run git clone command
+   -> git clone https://github.com/NithyaGit25/PythonAutomation.git
+
+
+->  It will clone the repository and create a Repo folder locally.
+    e.g. Repo folder name : PythonAutomation
+
+
+
+
+
+
+
+
